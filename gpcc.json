@@ -1,14 +1,13 @@
 {
     "name": "gpcc",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "G-PCC point cloud decoder (MPEG, ISO/IEC 23090-9)",
     "filters": [
         "gpccdec"
     ],
     "help": "This filter decodes point clouds compressed with MPEG G-PCC (ISO/IEC 23090-9), as MPEG's test model TMC13 writes them: octree, triangle soup and predictive geometry, colours or reflectance. It gives a PLY file, that mesh3d draws as a picture or as an interactive scene: name both. Of a sequence, the first cloud is decoded.",
     "support": [
-        "image",
-        "canvas"
+        "image"
     ],
     "sources": "https://codeload.github.com/Bevara/gpcc/zip/refs/heads/main",
     "projects": [
@@ -23,6 +22,9 @@
     ],
     "extension": {
         "gpcc": "img"
+    },
+    "dependencies": {
+        "bevara:mesh3d": "^1.5.2"
     },
     "using": [
         "mm_solver_minimal_1.0.1",
