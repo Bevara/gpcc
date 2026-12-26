@@ -1,0 +1,50 @@
+{
+    "name": "gpcc",
+    "version": "1.0.0",
+    "description": "G-PCC point cloud decoder (MPEG, ISO/IEC 23090-9)",
+    "filters": [
+        "gpccdec"
+    ],
+    "help": "This filter decodes point clouds compressed with MPEG G-PCC (ISO/IEC 23090-9), as MPEG's test model TMC13 writes them: octree, triangle soup and predictive geometry, colours or reflectance. It gives a PLY file, that mesh3d draws as a picture or as an interactive scene: name both. Of a sequence, the first cloud is decoded.",
+    "support": [
+        "image",
+        "canvas"
+    ],
+    "sources": "https://codeload.github.com/Bevara/gpcc/zip/refs/heads/main",
+    "projects": [
+        "gpac",
+        "mpeg-pcc-tmc13"
+    ],
+    "filter_source": {
+        "gpccdec": "dec_gpcc.c"
+    },
+    "Format": [
+        "G-PCC"
+    ],
+    "extension": {
+        "gpcc": "img"
+    },
+    "using": [
+        "mm_solver_minimal_1.0.1",
+        "mm_solver_minimal_1.0.8",
+        "mm_solver_1.0.1",
+        "mm_solver_1.0.2",
+        "mm_solver_1.0.3",
+        "mm_solver_1.0.4",
+        "mm_solver_1.0.5",
+        "mm_solver_1.0.6",
+        "mm_solver_1.0.7",
+        "mm_solver_1.0.8",
+        "mm_solver_1.0.9",
+        "mm_solver_1.0.10",
+        "mm_solver_1.0.11",
+        "mm_solver_1.0.14",
+        "mm_solver_1.0.15",
+        "mm_solver_1.0.17"
+    ],
+    "patents": {
+        "status": "licence-required",
+        "note": "MPEG G-PCC (ISO/IEC 23090-9, 2023): recent patents apply, and the licence of the test model grants none",
+        "checked": "2026-12-25"
+    }
+}
